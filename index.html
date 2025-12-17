@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <style>
+        /* CSS STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background-color: #2c3e50;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Layout Container for Image and Text */
+        .content-container {
+            display: flex;
+            align-items: center; /* Centers items vertically */
+            justify-content: center;
+            gap: 40px; /* Space between image and text */
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .content-image {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .description {
+            flex: 1; /* Takes up remaining space */
+        }
+
+        /* Sections */
+        section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        #home { background-color: #f9f9f9; }
+        #mid { background-color: #ffffff; }
+
+        #mid .content-container {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        footer {
+            padding: 50px;
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .content-container {
+                flex-direction: column; /* Stack image on top of text on phones */
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">BRAND</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#mid">Mid Page</a></li>
+            <li><a href="#footer">Footer</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="content-container">
+            <a href="#mid"><img src="MJ.jpeg" alt="Home Image" class="content-image"></a>
+            <div class="description">
+                <h2>Welcome Home</h2>
+                <p>This is the home section.This is a picture of the goat the myth the legend Michaele Jackson your content.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="mid">
+        <div class="content-container">
+            <a href="#home"><img src="SHOE.jpeg" alt="Mid Image" class="content-image"></a>
+            <div class="description">
+                <h2>Middle Insights</h2>
+                <p>Here in the mid-page, this is an image of very good green shoe Ijust bought yesterday </p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <h2>Connect With Us</h2>
+        <p>Copyright © 2025 | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
